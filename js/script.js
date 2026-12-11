@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", loadPortfolio);
 
 async function loadPortfolio() {
