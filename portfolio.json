@@ -1,0 +1,114 @@
+
+{
+  "personalInfo": {
+    "name": "Eve Elisha T. Ferrer",
+    "title": "BSIT Student | Aspiring IT Professional",
+    "tagline": "Learning, creating, and exploring the world of technology.",
+    "profileImage": "images/profile.jpg",
+    "about": "Hello! I am Eve Elisha T. Ferrer, a Bachelor of Science in Information Technology student at Caraga State University. I am interested in programming, web development, database management, and technology. I enjoy learning new skills, solving problems, and creating projects that improve my knowledge. My goal is to become a skilled IT professional and continue growing in the technology field.",
+    "interests": [
+      "Programming",
+      "Web Development",
+      "Database Management",
+      "Technology and Innovation"
+    ],
+    "goals": "My goal is to improve my programming skills, gain experience in software development, and become a successful IT professional."
+  },
+
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/eveelisha-star"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/eveelisha.ferrer"
+    }
+  ],
+
+  "skills": [
+    {
+      "category": "Programming",
+      "items": [
+        "C",
+        "Python",
+        "PHP"
+      ]
+    },
+    {
+      "category": "Web Development",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Technical Skills",
+      "items": [
+        "Database Management",
+        "Cisco Packet Tracer",
+        "Computer Networking"
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "year": "Present",
+      "description": "Currently studying Information Technology and developing knowledge in programming, networking, database management, and web development."
+    }
+  ],
+
+  
+"projects": [
+    {
+      "title": "Bus Route Application",
+      "category": "Application",
+      "description": "A school project designed to help users follow bus routes and identify their next stop using map-based navigation.",
+      "image": "images/project1.jpg",
+      "technologies": [
+        "Programming",
+        "Maps",
+        "Application Development"
+      ],
+      "link": "#"
+    },
+    {
+      "title": "Basic Calculator",
+      "category": "Programming",
+      "description": "A simple calculator program that performs basic mathematical operations such as addition, subtraction, multiplication, and division.",
+      "image": "images/project2.jpg",
+      "technologies": [
+        "C++",
+        "Programming Logic",
+        "Conditional Statements"
+      ],
+      "link": "#"
+    },
+    {
+      "title": "Database Management System",
+      "category": "Database",
+      "description": "A school project focused on developing and testing database system features while applying programming and database management concepts.",
+      "image": "images/project3.jpg",
+      "technologies": [
+        "Database Management",
+        "Programming",
+        "System Development"
+      ],
+      "link": "#"
+    }
+],
+
+  "contact": {
+    "email": "eveelisha.f@gmail.com",
+    "message": "Feel free to contact me for questions, collaboration, or opportunities."
+  },
+
+  "footer": {
+    "identity": "Eve Elisha T. Ferrer",
+    "copyright": "© 2026 Eve Elisha T. Ferrer. All rights reserved."
+  }
+}
