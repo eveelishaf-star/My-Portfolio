@@ -73,7 +73,7 @@
         "Maps",
         "Application Development"
       ],
-      "link": "#"
+      "link": "projects/bus-route.html"
     },
     {
       "title": "Basic Calculator",
@@ -85,7 +85,7 @@
         "Programming Logic",
         "Conditional Statements"
       ],
-      "link": "#"
+      "link": "projects/calculator.html"
     },
     {
       "title": "Database Management System",
@@ -97,7 +97,7 @@
         "Programming",
         "System Development"
       ],
-      "link": "#"
+      "link": "projects/database management system.html"
     }
 ],
 
