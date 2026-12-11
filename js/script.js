@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", loadPortfolio);
 
 async function loadPortfolio() {
@@ -92,6 +93,7 @@ function renderSkills(skills) {
 }
 
 
+
 function renderProjects(projects) {
     const container = document.getElementById("projects-container");
     const filters = document.getElementById("project-filters");
@@ -111,6 +113,7 @@ function renderProjects(projects) {
 
         container.innerHTML = filteredProjects.map(project => `
             <div class="project-card">
+                <img src="${project.image}" alt="${project.title}">
                 <h3>${project.title}</h3>
                 <p>${project.description}</p>
                 <a href="${project.link}" target="_blank">View Project</a>
@@ -118,21 +121,20 @@ function renderProjects(projects) {
         `).join("");
     }
 
-    
-filters.addEventListener("click", function(event) {
-    if (event.target.classList.contains("filter-btn")) {
-        document.querySelectorAll(".filter-btn").forEach(button => {
-            button.classList.remove("active");
-        });
+    filters.addEventListener("click", function(event) {
+        if (event.target.classList.contains("filter-btn")) {
+            document.querySelectorAll(".filter-btn").forEach(button => {
+                button.classList.remove("active");
+            });
 
-        event.target.classList.add("active");
+            event.target.classList.add("active");
+            displayProjects(event.target.dataset.category);
+        }
+    });
 
-        displayProjects(event.target.dataset.category);
-    }
-});
+    filters.querySelector('[data-category="All"]').classList.add("active");
 
-filters.querySelector('[data-category="All"]').classList.add("active");
-
+    displayProjects("All");
 }
 
 
