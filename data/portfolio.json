@@ -1,3 +1,4 @@
+
 {
   "personalInfo": {
     "name": "Eve Elisha T. Ferrer",
@@ -67,7 +68,7 @@
       "title": "Bus Route Application",
       "category": "Application",
       "description": "A school project designed to help users follow bus routes and identify their next stop using map-based navigation.",
-      "image": "images/project1.jpg",
+      "image": "images/bus-route.png",
       "technologies": [
         "Programming",
         "Maps",
