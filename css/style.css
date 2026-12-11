@@ -458,3 +458,39 @@ body.dark-mode header {
     background: #8b5cf6;
     color: white;
 }
+
+
+/* Desktop Navigation Alignment */
+@media (min-width: 901px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    header nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        gap: 15px;
+    }
+
+    #site-logo {
+        white-space: nowrap;
+        margin-right: auto;
+    }
+
+    #nav-menu {
+        display: flex;
+        align-items: center;
+        flex-wrap: nowrap;
+        gap: 22px;
+        list-style: none;
+        white-space: nowrap;
+    }
+
+    #theme-toggle {
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+}
