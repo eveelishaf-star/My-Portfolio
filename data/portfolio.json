@@ -1,10 +1,9 @@
-
 {
   "personalInfo": {
     "name": "Eve Elisha T. Ferrer",
     "title": "BSIT Student | Aspiring IT Professional",
     "tagline": "Learning, creating, and exploring the world of technology.",
-    "profileImage": "images/profile.jpg",
+    "profileImage": "images/profile.png",
     "about": "Hello! I am Eve Elisha T. Ferrer, a Bachelor of Science in Information Technology student at Caraga State University. I am interested in programming, web development, database management, and technology. I enjoy learning new skills, solving problems, and creating projects that improve my knowledge. My goal is to become a skilled IT professional and continue growing in the technology field.",
     "interests": [
       "Programming",
@@ -80,7 +79,7 @@
       "title": "Basic Calculator",
       "category": "Programming",
       "description": "A simple calculator program that performs basic mathematical operations such as addition, subtraction, multiplication, and division.",
-      "image": "images/project2.jpg",
+      "image": "images/calculator.png",
       "technologies": [
         "C++",
         "Programming Logic",
@@ -92,7 +91,7 @@
       "title": "Database Management System",
       "category": "Database",
       "description": "A school project focused on developing and testing database system features while applying programming and database management concepts.",
-      "image": "images/project3.jpg",
+      "image": "images/database management system.png",
       "technologies": [
         "Database Management",
         "Programming",
